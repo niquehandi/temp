@@ -1,0 +1,14 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Environment files: never commit secrets (only .env.example)
+.env
+.env.*
+!.env.example
+.vercel
+
+# Local tool settings
+.claude/
+dist-widget
